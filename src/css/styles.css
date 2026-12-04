@@ -7,7 +7,7 @@
 /* Common styles */
 
 @import url('./base.css');
-@import url('./container.css');
+@import url('./common.css');
 
 /* Sections style */
 @import url('./header.css');
@@ -15,3 +15,4 @@
 @import url('./badges.css');
 @import url('./back-link.css');
 @import url('./footer.css');
+@import url('./the-materials.css');
